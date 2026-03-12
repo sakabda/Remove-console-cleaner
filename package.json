@@ -1,0 +1,69 @@
+{
+  "name": "smart-console-cleaner",
+  "displayName": "smart-console-cleaner",
+  "description": "Delete and remove console logs",
+  "author": "Sakabda Das",
+  "publisher": "SakabdaDas",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:smart-console-cleaner.removeConsoleLogs"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "smart-console-cleaner.removeConsoleLogs",
+        "title": "Remove Console Logs"
+      }
+    ]
+  },
+  "menus": {
+    "editor/context": [
+      {
+        "command": "smart-console-cleaner.removeConsoleLogs",
+        "group": "navigation"
+      }
+    ]
+  },
+  "viewsContainers": {
+    "activitybar": [
+      {
+        "id": "console-log-cleaner",
+        "title": "Console Cleaner",
+        "icon": "resources/icon.svg"
+      }
+    ]
+  },
+  "views": {
+    "console-log-cleaner": [
+      {
+        "id": "consoleLogView",
+        "name": "Console Logs"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.110.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.56.1",
+    "eslint": "^9.39.3",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
