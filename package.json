@@ -1,18 +1,38 @@
 {
   "name": "smart-console-cleaner",
-  "displayName": "smart-console-cleaner",
-  "description": "Delete and remove console logs",
-  "author": "Sakabda Das",
-  "publisher": "SakabdaDas",
+  "displayName": "Smart Console Cleaner",
+  "description": "Quickly detect and remove console.log, console.warn, and console.error statements from your code.",
   "version": "0.0.1",
+  "publisher": "SakabdaDas",
+  "author": "Sakabda Das",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sakabda/Remove-console-cleaner"
+  },
+  "bugs": {
+    "url": "https://github.com/sakabda/Remove-console-cleaner/issues"
+  },
+  "homepage": "https://github.com/sakabda/Remove-console-cleaner",
+  "icon": "resources/icon.png",
   "engines": {
     "vscode": "^1.110.0"
   },
   "categories": [
     "Other"
   ],
+  "keywords": [
+    "console",
+    "remove-console",
+    "console-cleaner",
+    "javascript",
+    "typescript",
+    "debug",
+    "vscode-extension"
+  ],
   "activationEvents": [
-    "onCommand:smart-console-cleaner.removeConsoleLogs"
+    "onCommand:smart-console-cleaner.removeConsoleLogs",
+    "onView:consoleLogView"
   ],
   "main": "./out/extension.js",
   "contributes": {
@@ -21,32 +41,33 @@
         "command": "smart-console-cleaner.removeConsoleLogs",
         "title": "Remove Console Logs"
       }
-    ]
-  },
-  "menus": {
-    "editor/context": [
-      {
-        "command": "smart-console-cleaner.removeConsoleLogs",
-        "group": "navigation"
-      }
-    ]
-  },
-  "viewsContainers": {
-    "activitybar": [
-      {
-        "id": "console-log-cleaner",
-        "title": "Console Cleaner",
-        "icon": "resources/icon.svg"
-      }
-    ]
-  },
-  "views": {
-    "console-log-cleaner": [
-      {
-        "id": "consoleLogView",
-        "name": "Console Logs"
-      }
-    ]
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "smart-console-cleaner.removeConsoleLogs",
+          "group": "navigation"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "console-log-cleaner",
+          "title": "Console Cleaner",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "console-log-cleaner": [
+        {
+          "id": "consoleLogView",
+          "name": "Console Logs",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    }
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",
