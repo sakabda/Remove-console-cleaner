@@ -45,8 +45,6 @@ npm install smart-console-cleaner
 
 ## 🚀 Installation & Usage
 
-> ⚠️ **Note:** This extension is **not yet published** on the VS Code Marketplace.
-> You need to run it locally in **Extension Development Mode**.
 
 ### Step 1 — Clone the Repository
 
@@ -117,29 +115,13 @@ function test() {
 
 ---
 
-## ⚠️ Known Issues
 
-The current version supports removal of **only** the following statement:
-
-```js
-console.log()
-```
-
-The following console methods are **not yet supported** in `v0.0.1`:
-
-```js
-console.error()
-console.warn()
-console.debug()
-```
-
-> 🔔 Support for additional console methods is planned for a future release.
 
 ---
 
 ## 📋 Release Notes
 
-### `v0.0.1` — Initial Release
+### `v0.0.3` — Initial Release
 
 - ✅ Remove all `console.log` statements via Command Palette
 

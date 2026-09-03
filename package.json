@@ -2,7 +2,7 @@
   "name": "smart-console-cleaner",
   "displayName": "Smart Console Cleaner",
   "description": "Quickly detect and remove console.log, console.warn, and console.error statements from your code.",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "publisher": "SakabdaDas",
   "author": "Sakabda Das",
   "license": "MIT",
